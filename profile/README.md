@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/xezom-labs/.github/main/assets/branding/xezom.png" width="80" height="80" alt="">
+<a href="https://www.xezom.com/"><img src="https://raw.githubusercontent.com/xezom-labs/.github/main/assets/branding/xezom.png" width="80" height="80" alt="Xezom home"></a>
 
 # Xezom
 
