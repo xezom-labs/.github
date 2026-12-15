@@ -6,13 +6,25 @@
 
 We build commercial software and open-source tools that help people write code, work with information and use technology on their own terms.
 
-## Open source
+## Open-source AI agent skills
+
+Give your coding agent accessibility guidance it can use while building a feature. Each free, MIT-licensed skill includes instructions, working examples and checks you can try. Start with a task in your own words in Codex, Claude Code or GitHub Copilot CLI.
+
+### [Xezom Web Accessibility](https://github.com/xezom-labs/xezom-web-accessibility)
+
+> Build a pickup form that lets customers choose another time if their first choice fills up.
+
+The skill helps the agent keep the customer’s entries, connect errors to the right field and make the form usable by keyboard. It also covers responsive navigation, dialogs and accessible page structure.
+
+[Install the Web skill](https://github.com/xezom-labs/xezom-web-accessibility#install) · [Try the pickup demo](https://github.com/xezom-labs/xezom-web-accessibility#examples) · [Contribute to Web](https://github.com/xezom-labs/xezom-web-accessibility#contribute)
 
 ### [Xezom macOS Accessibility](https://github.com/xezom-labs/xezom-macos-accessibility)
 
-Give your AI coding assistant practical guidance for building accessible Mac apps in SwiftUI and AppKit. Use the skill to check keyboard navigation, restore focus after a dialog closes, and test workflows with VoiceOver, Voice Control and Switch Control.
+> Add a Rename sheet to my Mac app’s project sidebar.
 
-[Read the contribution guide](https://github.com/xezom-labs/xezom-macos-accessibility/blob/main/CONTRIBUTING.md) · [View the MIT license](https://github.com/xezom-labs/xezom-macos-accessibility/blob/main/LICENSE)
+The skill helps the agent plan keyboard focus, preserve a draft during validation and check what happens after cancellation. It includes SwiftUI and AppKit examples and guides for VoiceOver, braille displays, Voice Control and Switch Control.
+
+[Install the macOS skill](https://github.com/xezom-labs/xezom-macos-accessibility#install) · [Explore Swift examples](https://github.com/xezom-labs/xezom-macos-accessibility#swift-examples) · [Contribute to macOS](https://github.com/xezom-labs/xezom-macos-accessibility#contribute)
 
 ## Engineering at Xezom
 
